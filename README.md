@@ -1,6 +1,6 @@
 # LangGraph chatbot with tools from an MCP server
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ronihorowitz/mcp-example/blob/main/mcp-search-chatbot.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/stavfadida/mcp-example/blob/main/mcp-search-chatbot.ipynb)
 
 A follow-up to the Gradio chatbot in the `chatbot` repository. The chatbot gets its tools
 from an external MCP server, [Tavily's hosted server](https://docs.tavily.com/documentation/mcp),
@@ -41,7 +41,7 @@ Colab secrets (key icon in the left sidebar), with notebook access enabled:
 Then run the cells in order.
 
 To open it from GitHub in Colab, use the link at the top, or **File → Open notebook → GitHub**,
-enter `ronihorowitz/mcp-example`, then choose `mcp-search-chatbot.ipynb`.
+enter `stavfadida/mcp-example`, then choose `mcp-search-chatbot.ipynb`.
 
 ## Files
 
